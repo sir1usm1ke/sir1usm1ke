@@ -1,5 +1,5 @@
 # sir1usm1ke
 
-Learning AI and building in public: forking repos I study, filing real bug reports, and building my first original projects.
+23 years frontline ops (dispatch, staffing, events). Now learning AI in public: 90 repos, real bug reports, first original builds. Next stop: teaching AI.
 
 ![GitHub stats](https://github-stats-extended.vercel.app/api?username=sir1usm1ke)
